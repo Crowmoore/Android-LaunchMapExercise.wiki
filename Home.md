@@ -8,4 +8,4 @@ Screenshot of the main view
 
 Screenshot of a specific location
 
-<img src="https://github.com/Crowmoore/Android-LaunchMapExercise/blob/master/screenshots/map1.png" alt="map view" width=200px>
+<img src="https://github.com/Crowmoore/Android-LaunchMapExercise/blob/master/screenshots/map2.png" alt="map view" width=200px>
